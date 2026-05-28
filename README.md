@@ -228,5 +228,8 @@ cell.borders.right = .solid(width: 1, color: .red)
 ## Author
 Kishikawa Katsumi, kishikawakatsumi@mac.com
 
+## Mantainer
+Alessandro Viviani
+
 ## License
 SpreadsheetView is available under the MIT license. See the LICENSE file for more info.
